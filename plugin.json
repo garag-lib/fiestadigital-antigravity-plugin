@@ -1,0 +1,18 @@
+{
+  "name": "fiestadigital",
+  "displayName": "FiestaDigital",
+  "version": "1.0.7",
+  "description": "Gestiona sitios y contenidos editoriales de FiestaDigital desde Antigravity: importa cartas, menús, comercios, productos y actividades desde fotos o PDFs, edita fichas en borrador y programa su publicación.",
+  "author": {
+    "name": "Manuel Peliz Gonzalez",
+    "url": "https://fiestadigital.es/"
+  },
+  "homepage": "https://fiestadigital.es/",
+  "repository": "https://github.com/garag-lib/fiestadigital-antigravity-plugin",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Muéstrame los sitios de FiestaDigital que puedo gestionar.",
+    "Importa los dos menús de esta foto como borradores.",
+    "Busca el menú que incluye arroz y dime en qué establecimiento se ofrece."
+  ]
+}
