@@ -1,8 +1,8 @@
 {
   "name": "fiestadigital",
   "displayName": "FiestaDigital",
-  "version": "1.0.7",
-  "description": "Gestiona sitios y contenidos editoriales de FiestaDigital desde Antigravity: importa cartas, menús, comercios, productos y actividades desde fotos o PDFs, edita fichas en borrador y programa su publicación.",
+  "version": "2.0.0",
+  "description": "Gestiona sitios y contenidos editoriales de FiestaDigital desde Antigravity (MCP 7.0.0): importa cartas, menús, comercios, productos y actividades desde fotos o PDFs, edita textos y selecciones de portada, gestiona borradores y programa su publicación.",
   "author": {
     "name": "Manuel Peliz Gonzalez",
     "url": "https://fiestadigital.es/"
